@@ -1,0 +1,28 @@
+{
+  "name": "odin-advhtmlcss-homepage",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/anvith069/odin-advhtmlcss-homepage#readme",
+  "bugs": {
+    "url": "https://github.com/anvith069/odin-advhtmlcss-homepage/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anvith069/odin-advhtmlcss-homepage.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "webpack",
+    "run": "webpack serve"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
+  }
+}
